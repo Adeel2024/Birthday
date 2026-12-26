@@ -174,8 +174,8 @@ function balloons(){
 
 }
 function letter(){
-  const text = `Dear ${NAME || "you"},\n\nSome chapters are read once and left behind. Yours is different. Every time I come back to it, I find something new to smile about.\n\nOf all the pages in my life, yours is the one I want to reread.`;
-  show(`<h1>My Favourite Chapter</h1><div class="letter" id="l"></div><button id="go" hidden>I read it</button>`);
+  const text = `Dear ${NAME || "you"},\n\nSome chapters are read once and left behind. Yours is different. Every time I come back to it, I find something new to smile about.`;
+  show(`<h1>A little note</h1><div class="letter" id="l"></div><button id="go" hidden>I read it</button>`);
   const l=document.getElementById("l"), go=document.getElementById("go"); let i=0;
   const tm=setInterval(()=>{ l.textContent=text.slice(0,++i); if(i>=text.length){ clearInterval(tm); go.hidden=false; } },38);
   l.onclick=()=>{ i=text.length-1; };
@@ -226,7 +226,7 @@ function gift(){
   show(`<h1>A small gift for you</h1><p>Tap the box to open it.</p><button id="box" class="alt big" aria-label="Open the gift">🎁</button>`);
   on("box",()=>{
     rain(70);
-    show(`<div class="big">🌷</div><h1>More than a friend</h1><p>That's what you are to me. No big words needed.</p><button id="go">One more thing</button>`);
+    show(`<div class="big">🌷</div><h1>My Favourite Chapter</h1><p>Of all the pages in my life, yours is the one I want to reread.</p><button id="go">One more thing</button>`);
     on("go", q3);
   });
 }
