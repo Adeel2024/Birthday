@@ -5,7 +5,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;1,500&family=Quicksand:wght@500;700&display=swap">
 <style>
 /* one centred scene at a time over a night sky */
-:root{--bg:#1b1233;--bg2:#3a1f52;--fg:#fdf3ea;--gold:#ffc766;--rose:#ff8fa3;--sky:#7fd4e8;--mint:#a8e6a1;color-scheme:dark}
+:root{--bg:#140508;--bg2:#4a0a14;--fg:#fdf3ea;--gold:#f2b36b;--rose:#ff5266;--sky:#ff9aa2;--mint:#ffd9c7;color-scheme:dark}
 html,body{height:100%}
 body{background:radial-gradient(circle at 50% 110%,var(--bg2),var(--bg) 70%) var(--bg);color:var(--fg);font:500 17px/1.6 Quicksand,system-ui,sans-serif;text-align:center;overflow-x:hidden}
 main{min-height:100%;display:grid;place-items:center;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:24px;box-sizing:border-box;position:relative;z-index:1}
@@ -47,7 +47,7 @@ button:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
 .stars{position:fixed;inset:0;pointer-events:none}
 .stars b{position:absolute;width:3px;height:3px;border-radius:50%;background:var(--fg);animation:twinkle 3s ease-in-out infinite}
 @keyframes twinkle{50%{opacity:.15;transform:scale(.5)}}
-.lantern{position:fixed;bottom:-40px;width:14px;height:19px;border-radius:45%;background:var(--gold);box-shadow:0 0 16px 4px #ffc76677;opacity:.55;pointer-events:none;animation:rise linear infinite}
+.lantern{position:fixed;bottom:-40px;width:14px;height:19px;border-radius:45%;background:var(--gold);box-shadow:0 0 16px 4px #f2b36b77;opacity:.55;pointer-events:none;animation:rise linear infinite}
 @keyframes rise{to{transform:translate(30px,-115vh)}}
 .big{animation:bob 2.6s ease-in-out infinite}
 @keyframes bob{50%{transform:translateY(-8px) scale(1.06)}}
@@ -68,11 +68,11 @@ textarea{width:100%;box-sizing:border-box;border-radius:14px;border:2px solid va
 a.send{display:inline-block;background:var(--mint);color:var(--bg);font-weight:700;border-radius:99px;padding:13px 28px;text-decoration:none}
 #music{position:fixed;top:calc(env(safe-area-inset-top,0px) + 10px);right:calc(env(safe-area-inset-right,0px) + 10px);z-index:3;padding:8px 14px;font-size:14px;background:#ffffff1f;color:var(--fg)}
 .sky{position:fixed;inset:0;pointer-events:none;background:
- radial-gradient(ellipse 70% 34% at 18% 22%,#7b3fa066,transparent 70%),
- radial-gradient(ellipse 60% 30% at 85% 62%,#2f6fb055,transparent 70%),
- radial-gradient(ellipse 50% 26% at 30% 85%,#c2558044,transparent 70%),
- linear-gradient(118deg,transparent 30%,#8f7ad022 44%,#e8dcff30 50%,#8f7ad022 56%,transparent 70%),
- linear-gradient(#090720,#1b1233 55%,#3a1f52)}
+ radial-gradient(ellipse 70% 34% at 18% 22%,#9b111e66,transparent 70%),
+ radial-gradient(ellipse 60% 30% at 85% 62%,#6d071a66,transparent 70%),
+ radial-gradient(ellipse 50% 26% at 30% 85%,#d1203f44,transparent 70%),
+ linear-gradient(118deg,transparent 30%,#b3263a22 44%,#ffb3b830 50%,#b3263a22 56%,transparent 70%),
+ linear-gradient(#050203,#140508 55%,#4a0a14)}
 .moon{position:absolute;top:calc(env(safe-area-inset-top,0px) + 56px);left:8%;width:64px;height:64px;border-radius:50%;background:radial-gradient(circle at 32% 38%,#d9cfae 0 9px,transparent 10px),radial-gradient(circle at 64% 66%,#ddd3b4 0 7px,transparent 8px),radial-gradient(circle at 62% 28%,#e3dabc 0 4px,transparent 5px),#fbf3d5;box-shadow:0 0 24px 6px #fbf3d566,0 0 80px 24px #fbf3d522}
 .cake .candle{width:10px;height:36px;bottom:126px;background:repeating-linear-gradient(45deg,var(--sky) 0 5px,var(--fg) 5px 9px)}
 .cake .candle::after{left:-9px;width:28px;height:44px;border-radius:50% 50% 50% 50%/68% 68% 32% 32%;background:radial-gradient(ellipse at 50% 76%,#fff 0 18%,#ffe27a 38%,#ff9d2e 66%,#ff5a2a 100%);box-shadow:0 0 22px 9px #ffb34788,0 0 60px 24px #ff8a2a44;transform-origin:50% 100%}
@@ -95,7 +95,7 @@ main{min-height:100svh;padding-top:max(76px,env(safe-area-inset-top) + 62px);pad
 h1{font-size:clamp(34px,9vw,49px);line-height:1.14;margin-bottom:16px}
 p{font-size:clamp(18px,4.7vw,21px);line-height:1.65;margin-bottom:25px}
 .big{font-size:clamp(88px,23vw,112px);margin-bottom:22px}
-button{min-height:56px;padding:16px 30px;font-size:clamp(17px,4.5vw,19px);box-shadow:0 8px 24px #09072055;transition:transform .22s ease,filter .22s ease}
+button{min-height:56px;padding:16px 30px;font-size:clamp(17px,4.5vw,19px);box-shadow:0 8px 24px #05020355;transition:transform .22s ease,filter .22s ease}
 button:active{transform:scale(.96);filter:brightness(1.08)}
 .row{gap:14px}.row button{flex:1 1 140px}
 .note{font-size:18px;line-height:1.5}
@@ -103,23 +103,23 @@ button:active{transform:scale(.96);filter:brightness(1.08)}
 .balloon{height:154px;min-height:154px;box-shadow:none}
 .balloon i{width:100px;height:122px;margin-left:-50px;box-shadow:inset -13px -15px 0 #0002,inset 12px 10px 18px #ffffff22,0 12px 28px #0003}
 .balloon span{font-size:26px}
-.bar{height:24px;margin:24px 0;box-shadow:0 0 22px #ff8fa344}
+.bar{height:24px;margin:24px 0;box-shadow:0 0 22px #ff526644}
 .cake{transform:scale(1.12);margin-top:58px;margin-bottom:34px}
-.letter{padding:26px;border-radius:20px;font-size:clamp(21px,5.4vw,24px);line-height:1.8;box-shadow:0 18px 45px #09072066}
+.letter{padding:26px;border-radius:20px;font-size:clamp(21px,5.4vw,24px);line-height:1.8;box-shadow:0 18px 45px #05020366}
 .cards{gap:16px;margin:22px 0 26px}.card{min-height:92px;padding:20px;font-size:18px;line-height:1.5;backdrop-filter:blur(12px)}
 .field{height:min(390px,48svh);min-height:310px;margin:14px 0 20px}
 .star{font-size:42px;padding:12px;min-height:60px;min-width:60px}
 textarea{font-size:18px;line-height:1.65;padding:16px;min-height:130px}
-a.send{padding:16px 30px;font-size:18px;box-shadow:0 8px 24px #09072055}
-#music{min-height:46px;padding:10px 16px;font-size:15px;backdrop-filter:blur(12px);border:1px solid #ffffff2a;box-shadow:0 8px 24px #09072055}
+a.send{padding:16px 30px;font-size:18px;box-shadow:0 8px 24px #05020355}
+#music{min-height:46px;padding:10px 16px;font-size:15px;backdrop-filter:blur(12px);border:1px solid #ffffff2a;box-shadow:0 8px 24px #05020355}
 .sky{background-size:150% 150%;animation:skyGlow 18s ease-in-out infinite alternate}
-@keyframes skyGlow{from{filter:hue-rotate(-7deg) brightness(.92)}to{filter:hue-rotate(9deg) brightness(1.12)}}
+@keyframes skyGlow{from{filter:hue-rotate(-4deg) brightness(.92)}to{filter:hue-rotate(4deg) brightness(1.12)}}
 .moon{animation:moonGlow 4s ease-in-out infinite alternate}
 @keyframes moonGlow{to{box-shadow:0 0 34px 10px #fbf3d588,0 0 100px 34px #fbf3d544;transform:scale(1.06)}}
 .balloon.pop span{text-shadow:0 0 24px currentColor}
-.heart{position:fixed;bottom:-50px;z-index:0;pointer-events:none;color:#ff9eb5;opacity:0;text-shadow:0 0 18px #ff8fa388;animation:heartRise linear infinite}
+.heart{position:fixed;bottom:-50px;z-index:0;pointer-events:none;color:#ff6b7d;opacity:0;text-shadow:0 0 18px #ff526688;animation:heartRise linear infinite}
 @keyframes heartRise{0%{transform:translate3d(0,0,0) rotate(-12deg) scale(.7);opacity:0}12%{opacity:.34}85%{opacity:.22}100%{transform:translate3d(32px,-115svh,0) rotate(18deg) scale(1.25);opacity:0}}
-@keyframes softPulse{50%{box-shadow:0 0 34px #ff8fa366}}
+@keyframes softPulse{50%{box-shadow:0 0 34px #ff526666}}
 #go,#fb,#skip,.send{animation:softPulse 2.8s ease-in-out infinite}
 @media(max-width:390px){main{padding-left:18px;padding-right:18px}.scene{max-width:100%}.balloons{gap:30px 8px}.balloon{height:142px;min-height:142px}.balloon i{width:88px;height:110px;margin-left:-44px}.letter{padding:21px}.cake{transform:scale(1.02)}}
 @media(min-width:700px){main{padding-top:88px}.scene{max-width:560px}}
@@ -136,7 +136,7 @@ const NAME = "";  // her name, e.g. "Sara"
 const PHONE = "923476393704"; // YOUR WhatsApp number: country code + number, digits only, e.g. "923001234567"
 const phone = PHONE || (/^#\d{10,15}$/.test(location.hash) ? location.hash.slice(1) : "");
 const s = document.getElementById("s");
-const colors = ["#ffc766","#ff8fa3","#7fd4e8","#a8e6a1"];
+const colors = ["#f2b36b","#ff5266","#ff9aa2","#ffd9c7"];
 const hi = NAME ? ", " + NAME : "";
 
 function show(html){ whoosh(); s.innerHTML = html; s.style.animation = "none"; void s.offsetWidth; s.style.animation = ""; }
@@ -155,7 +155,7 @@ function question(title, a, b, replyA, replyB, next){
 }
 
 function start(){
-  show(`<div class="big">🤫</div><h1>Psst${hi}… something is waiting for you</h1><p>It was made for one person only. Curious?</p><button id="go">Let me see</button>`);
+  show(`<div class="big">🤫</div><h1>Psst${hi}… something is waiting for you</h1><p>It was made for one person only, for the 27th of December. Curious?</p><button id="go">Let me see</button>`);
   on("go", ()=>{ if(!musicOn) document.getElementById("music").click(); q1(); });
 }
 function q1(){
@@ -174,15 +174,15 @@ function balloons(){
 
 }
 function letter(){
-  const text = `Dear ${NAME || "you"},\n\nYou have a way of making a normal day lighter. A small message from you, one laugh, and everything feels better.\n\nI'm really glad you exist.`;
-  show(`<h1>A little note</h1><div class="letter" id="l"></div><button id="go" hidden>I read it</button>`);
+  const text = `Dear ${NAME || "you"},\n\nSome chapters are read once and left behind. Yours is different. Every time I come back to it, I find something new to smile about.\n\nOf all the pages in my life, yours is the one I want to reread.`;
+  show(`<h1>My Favourite Chapter</h1><div class="letter" id="l"></div><button id="go" hidden>I read it</button>`);
   const l=document.getElementById("l"), go=document.getElementById("go"); let i=0;
   const tm=setInterval(()=>{ l.textContent=text.slice(0,++i); if(i>=text.length){ clearInterval(tm); go.hidden=false; } },38);
   l.onclick=()=>{ i=text.length-1; };
   on("go", cards);
 }
 function cards(){
-  const items=["Your smile changes the mood of a whole room.","You care, even about the small things.","Talking to you is the best part of many days."];
+  const items=["Among a thousand pretty words and faces, your innocence speaks to me the loudest.","You're a bit moody, but beautifully straightforward.","And above all, your smile is like a starlit galaxy I keep staring, lost in its mystery, still longing to discover more."];
   show(`<h1>Three things I noticed</h1><p>Tap each card.</p><div class="cards">${items.map((x,i)=>`<button class="card" style="--c:${colors[i]}">Card ${i+1}</button>`).join("")}</div><button id="go" hidden>Next</button>`);
   let left=3;
   s.querySelectorAll(".card").forEach((el,i)=>el.onclick=()=>{
@@ -256,7 +256,7 @@ function cake(){
     document.getElementById("c").classList.add("cut");
     setTimeout(()=>{
       rain(160); party(); cheer(); setTimeout(playSong,1800);
-      document.getElementById("m").innerHTML=`<h1>Happy Birthday${hi}! 🎂</h1><p>May this new year of your life bring you gentle mornings, genuine smiles, dreams that come true, and people who make your heart feel at home. You deserve more happiness than words can hold. ❤️</p><button id="fb">One last thing</button>`;
+      document.getElementById("m").innerHTML=`<h1>Happy Birthday${hi}! 🎂</h1><p><strong>27th December</strong><br><em>The day my favourite chapter began.</em></p><p>May this new year of your life bring you gentle mornings, genuine smiles, dreams that come true, and people who make your heart feel at home. You deserve more happiness than words can hold. ❤️</p><button id="fb">One last thing</button>`;
       on("fb", feedback);
     },2000);
   });
